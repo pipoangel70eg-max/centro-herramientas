@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Herramientas Digitales</title>
+
+  <!-- ===== CSS ===== -->
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f3f4f6;
+      color: #333;
+    }
+
+    header {
+      background-color: #1e40af;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h2 {
+      margin-top: 0;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #1e40af;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .card a:hover {
+      background-color: #1e3a8a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Centro de Herramientas Digitales</h1>
+    <p>Herramientas para estudio y organización</p>
+    <p id="currentTime"></p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Canva</h2>
+      <p>Diseño gráfico para proyectos escolares.</p>
+      <a href="https://www.canva.com" target="_blank">Abrir Canva</a>
+    </div>
+
+    <div class="card">
+      <h2>Google Keep</h2>
+      <p>Notas rápidas en la nube.</p>
+      <a href="https://keep.google.com" target="_blank">Abrir Keep</a>
+    </div>
+
+    <div class="card">
+      <h2>Trello</h2>
+      <p>Gestión de tareas y proyectos.</p>
+      <a href="https://trello.com" target="_blank">Abrir Trello</a>
+    </div>
+
+    <div class="card">
+      <h2>Google Scholar</h2>
+      <p>Artículos académicos y científicos.</p>
+      <a href="https://scholar.google.com" target="_blank">Abrir Scholar</a>
+    </div>
+
+    <div class="card">
+      <h2>Google Drive</h2>
+      <p>Almacenamiento de archivos.</p>
+      <a href="https://drive.google.com" target="_blank">Abrir Drive</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 | Página educativa</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    function mostrarHora() {
+      const ahora = new Date();
+      const hora = ahora.toLocaleTimeString("es-MX");
+      document.getElementById("currentTime").textContent =
+        "Hora actual: " + hora;
+    }
+
+    setInterval(mostrarHora, 1000);
+    mostrarHora();
+  </script>
+</body>
+</html>
